@@ -11,7 +11,7 @@
 
   **Mnemonics:** Mnemonics are 12 words, insert them in order and separate them by space.
 
-  **JSON Keystore:** Paste your keystore content in the text field. Your keystore should be in BIP44 format. The password that used to create this wallet should be inserted too.
+  **JSON Keystore:** Paste your keystore content in the text field. Keystores exported by common Ethereum wallets such as MetaMask, Geth or Gilu are accepted. The password that used to create this wallet should be inserted too.
 
   **Private Key:** Just paste your wallet's private key in the text field.
 
